@@ -1,0 +1,9 @@
+  this is a new type of border
+    <div class="square"></div>
+.square{
+    background-color: lightcoral;
+    width: 200px;
+    height: 200px;
+    border: 1px solid tan;
+    border-radius: 50% 10% 50% 10% / 10% 50% 10% 50%;
+}

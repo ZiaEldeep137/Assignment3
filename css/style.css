@@ -1,7 +1,224 @@
-.square{
-    background-color: lightcoral;
-    width: 200px;
-    height: 200px;
-    border: 1px solid tan;
-    border-radius: 50% 10% 50% 10% / 10% 50% 10% 50%;
+/* ^global CSS */
+:root {
+    scroll-behavior: smooth;
+    font-family: "Exo", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a,
+span {
+    display: inline-block;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.boxShadow {
+    box-shadow: 6px 2px 0px #000;
+}
+
+.textShadow {
+    text-shadow: 3px 3px 1px #33301B;
+}
+
+/* ^nav */
+svg {
+    width: 12px;
+    height: 12px;
+    color: #D1D5DC;
+    margin-block: auto;
+}
+
+.nav {
+    margin-top: 15px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid #000000;
+    border-radius: 20px;
+    padding: 20px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    z-index: 999;
+}
+
+.nav-links ul {
+    display: flex;
+    justify-content: space-between;
+    line-height: 36px;
+    gap: 10px;
+}
+
+.nav-links ul li a {
+    /* font-family: EXO, sans-serif; */
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    color: #111;
+}
+
+.nav-links ul li a:hover {
+    color: #FF7A50;
+}
+
+.nav .logo {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 36px;
+    color: #111;
+}
+
+.nav .logo span {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 36px;
+    color: #f97200;
+}
+
+.nav-button {
+    font-family: EXO, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    color: #000;
+    padding: 0px 12px;
+    border-radius: 28px;
+    border: 2px solid #000;
+    background-color: #FFD15B;
+    transition: all 0.3s;
+}
+
+.nav-button:hover {
+    transform: translate(3px, 2px);
+}
+
+/* ^Hero Section */
+.hero {
+    height: 140vh;
+    background-color: #FFF085;
+    border-bottom: 4px solid #000;
+    /* position: absolute; */
+}
+
+.left-square {
+    width: 120px;
+    height: 120px;
+    background-color: #E6D878;
+    transform: rotate(17deg);
+    position: absolute;
+    top: 40px;
+    left: 48px;
+}
+
+.right-square {
+    width: 93px;
+    height: 93px;
+    background-color: rgb(255, 220, 125, 1);
+    position: absolute;
+    transform: rotate(43deg);
+    right: 90px;
+    top: 158px;
+}
+
+.trend-box {
+    background-color: #000;
+    padding: 13px;
+    transform: rotate(-3deg);
+    width: 165px;
+    height: 50px;
+    position: absolute;
+    top: 145px;
+    left: 70px;
+    font-family: EXO, sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 20px;
+    color: #fff;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 210px;
+    left: 66px;
+}
+
+.hero h1 {
+    font-family: EXO, sans-serif;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 90px;
+    color: #000;
+}
+
+.hero h2 {
+    font-family: EXO, sans-serif;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 90px;
+    color: #e7000b;
+}
+
+.hero h3 {
+    font-family: EXO, sans-serif;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 90px;
+    color: #155dfc;
+}
+
+.hero-img {
+    width: 581px;
+    height: 396px;
+    border: 4px solid #000;
+    background-image: url(../images/hero-image.png);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    top: 255px;
+    right: 60px;
+    transform: rotate(2deg);
+    transition: all 0.2s;
+}
+.hero-img:hover{
+    transform: translate(-4px , -4px);
+}
+
+.badge {
+    background-color: red;
+    width: 110px;
+    height: 45px;
+    padding: 8px;
+    border: 3px solid #000;
+    font-family: EXO, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #fff;
+    position: absolute;
+    top: -30px;
+    right: -18px;
+    transform: rotate(8deg);
 }
