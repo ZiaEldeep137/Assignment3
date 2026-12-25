@@ -29,7 +29,7 @@ ol {
 }
 
 .container {
-    width: 95%;
+    width: 96%;
     margin: auto;
 }
 
@@ -198,7 +198,7 @@ svg {
     background-size: cover;
     position: absolute;
     top: 255px;
-    right: 60px;
+    right: 40px;
     transform: rotate(2deg);
     transition: all 0.2s;
 }
@@ -270,7 +270,6 @@ svg {
 .hero-btn1:hover {
     box-shadow: 0px 0px 0px;
     transform: translate(3px, 4px);
-
 }
 
 .hero-btn2 {
@@ -293,8 +292,6 @@ svg {
 
 .gray {
     background-color: #F5F5F5;
-    /* height: 10000px;
-    position: relative; */
 }
 
 .py-50 {
