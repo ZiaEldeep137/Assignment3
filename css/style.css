@@ -494,3 +494,171 @@ border: 2px solid #000;
     position: sticky;
     top: 100px;
 }
+
+/* ^Layout fixes: keep the design stable on GitHub Pages and other screens */
+html,
+body {
+    overflow-x: hidden;
+}
+
+.container {
+    width: min(95%, 1400px);
+}
+
+.hero {
+    position: relative;
+    height: auto;
+    min-height: 820px;
+}
+
+.hero h1,
+.hero h2,
+.hero h3 {
+    font-size: clamp(48px, 5vw, 72px);
+    line-height: 1.15;
+}
+
+.hero-img {
+    width: min(581px, 42vw);
+}
+
+.white-box {
+    width: min(577px, 45vw);
+    height: auto;
+    min-height: 133px;
+}
+
+.buttons {
+    top: 705px;
+    bottom: auto;
+    flex-wrap: wrap;
+}
+
+.latest {
+    align-items: flex-start;
+}
+
+.latest-left {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+}
+
+.second-latest {
+    width: 100%;
+}
+
+.right {
+    width: 370px;
+    flex-shrink: 0;
+}
+
+.trend-now {
+    width: 100%;
+}
+
+@media (max-width: 1100px) {
+    .hero {
+        min-height: auto;
+        padding: 175px 24px 60px;
+    }
+
+    .trend-box,
+    .text,
+    .hero-img,
+    .white-box,
+    .buttons {
+        position: static;
+    }
+
+    .trend-box {
+        margin-bottom: 28px;
+    }
+
+    .hero-img {
+        width: 100%;
+        height: 340px;
+        margin: 36px 0;
+        position: relative;
+    }
+
+    .white-box {
+        width: 100%;
+        margin-bottom: 28px;
+    }
+
+    .buttons {
+        margin-top: 8px;
+    }
+
+    .latest {
+        flex-direction: column;
+    }
+
+    .latest-left,
+    .right {
+        width: 100%;
+    }
+
+    .right {
+        position: static;
+    }
+}
+
+@media (max-width: 760px) {
+    .nav {
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .nav .logo,
+    .nav .logo span {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .nav-links ul {
+        justify-content: flex-start;
+        white-space: nowrap;
+    }
+
+    .first-latest {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .latest h2 {
+        font-size: 36px;
+        line-height: 40px;
+    }
+
+    .second-latest {
+        flex-direction: column;
+        padding: 22px;
+    }
+
+    .image-latest {
+        width: 100%;
+    }
+
+    .image-latest img {
+        height: auto;
+    }
+
+    .latest-footer,
+    .footer-right {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .trend-now {
+        padding: 28px;
+    }
+}
