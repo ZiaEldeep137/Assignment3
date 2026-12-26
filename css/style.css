@@ -301,6 +301,12 @@ svg {
 .latest {
     display: flex;
     gap: 40px;
+    display: flex;
+    gap: 65px;
+    position: relative;
+    align-items: flex-start;
+    overflow: visible;
+
 }
 
 .latest-left {
@@ -339,9 +345,10 @@ svg {
 
 .trend-now {
     width: 370px;
+
     background-color: white;
     box-shadow: 6px 6px #000;
-    border: 3px solid #000;
+    border: 4px solid #000;
     padding: 40px;
     display: flex;
     flex-direction: column;
@@ -410,33 +417,34 @@ svg {
     color: #ad46ff;
 
 }
-.latest{
-    display: flex;
-    gap: 65px;
-}
-.right-second-latest{
+
+
+
+.right-second-latest {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
-.right-second-latest p{
+
+.right-second-latest p {
     font-family: EXO, sans-serif;
-font-size: 18px;
-font-weight: 400;
-line-height: 29px;
-color: #000;
-max-width: 570px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 29px;
+    color: #000;
+    max-width: 570px;
 }
-.tech-badge{
+
+.tech-badge {
     background-color: #FCDC20;
     width: 60px;
     font-family: EXO, sans-serif;
-font-size: 12px;
-font-weight: 700;
-line-height: 16px;
-color: #000;
-padding: 3px 10px;
-border: 2px solid #000;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    color: #000;
+    padding: 3px 10px;
+    border: 2px solid #000;
 
 }
 
@@ -447,11 +455,13 @@ border: 2px solid #000;
     gap: 25px;
     width: 789px;
 }
-.image-latest{
+
+.image-latest {
     width: 25%;
     position: relative;
 }
-.image-latest img{
+
+.image-latest img {
     height: 113px;
     border: 2px solid #000;
 }
@@ -480,27 +490,24 @@ border: 2px solid #000;
     display: flex;
     gap: 20px;
 }
-.heart{
+
+.heart {
     color: red;
 }
-.right{
+
+.right {
     display: flex;
     gap: 20px;
     flex-direction: column;
-    flex-wrap: wrap;
+    /* flex-wrap: wrap; */
     position: sticky;
-    top: 100px;
+    top: 10px;
+    width: 370px;
 }
 
-/* ^Layout fixes: keep the design stable on GitHub Pages and other screens */
-html,
-body {
-    overflow-x: hidden;
-}
 
-.container {
-    width: min(95%, 1400px);
-}
+
+
 
 .hero {
     position: relative;
@@ -531,9 +538,7 @@ body {
     flex-wrap: wrap;
 }
 
-.latest {
-    align-items: flex-start;
-}
+
 
 .latest-left {
     flex: 1;
@@ -545,16 +550,11 @@ body {
     width: 100%;
 }
 
-.right {
-    width: 370px;
-    flex-shrink: 0;
-}
 
-.trend-now {
-    width: 100%;
-}
 
-@media (max-width: 1100px) {
+
+
+/* @media (max-width: 1100px) {
     .hero {
         min-height: auto;
         padding: 175px 24px 60px;
@@ -658,4 +658,61 @@ body {
     .trend-now {
         padding: 28px;
     }
+} */
+
+
+.latest-right-categories {
+    border: 4px solid #000;
+    padding: 30px;
+}
+
+.latest-right-categories .cate-body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.latest-right-categories .cate-body h3 {
+    font-family: EXO, sans-serif;
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 36px;
+    color: #000;
+}
+
+.techs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tech24 {
+    border: 2px solid #000;
+    padding: 15px;
+    background-color: #ad46ff;
+    font-family: EXO, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #000;
+}
+
+.bg1 {
+    background-color: #fef9c2;
+}
+
+.bg2 {
+    background-color: #dbfce7;
+}
+
+.bg3 {
+    background-color: #fce7f3;
+}
+
+.bg4 {
+    background-color: #dbeafe;
+}
+
+.bg5 {
+    background-color: #f3e8ff;
 }
