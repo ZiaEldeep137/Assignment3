@@ -7,3 +7,6 @@
     border: 1px solid tan;
     border-radius: 50% 10% 50% 10% / 10% 50% 10% 50%;
 }
+
+
+dev in new shape
