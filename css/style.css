@@ -301,7 +301,6 @@ svg {
 .latest {
     display: flex;
     gap: 40px;
-    display: flex;
     gap: 65px;
     position: relative;
     align-items: flex-start;
@@ -505,10 +504,6 @@ svg {
     width: 370px;
 }
 
-
-
-
-
 .hero {
     position: relative;
     height: auto;
@@ -518,6 +513,10 @@ svg {
 .hero h1,
 .hero h2,
 .hero h3 {
+    /* this is i have learnt it from facebook 
+       clamp like min and max but w use it 
+       foe minscreen and prefered screen and max screen
+                    */
     font-size: clamp(48px, 5vw, 72px);
     line-height: 1.15;
 }
@@ -715,4 +714,31 @@ svg {
 
 .bg5 {
     background-color: #f3e8ff;
+}
+
+.left-btn {
+    width: 300px;
+    background-color: #000;
+    border: 2px solid #000;
+    font-family: EXO, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #fff;
+    padding: 10px 20px;
+    text-align: center;
+    box-shadow: 6px 2px 0px #000;
+
+    transition: all 0.6s;
+}
+
+.left-btn:hover {
+    /* transform: scale(1.2); */
+    transform: translate(1px, 2px);
+box-shadow: 0px 0px;
+    transition: all 0.5s;
+
+}
+.yellow{
+    background-color: #FFD230;
 }
