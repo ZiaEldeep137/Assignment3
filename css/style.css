@@ -41,6 +41,13 @@ ol {
     text-shadow: 3px 3px 1px #33301B;
 }
 
+.translate-box:hover {
+    transform: translate(1px, 2px);
+    box-shadow: 0px 0px;
+    transition: all 0.5s;
+
+}
+
 /* ^nav */
 svg {
     width: 12px;
@@ -417,8 +424,6 @@ svg {
 
 }
 
-
-
 .right-second-latest {
     display: flex;
     flex-direction: column;
@@ -453,6 +458,8 @@ svg {
     padding: 30px;
     gap: 25px;
     width: 789px;
+    box-shadow: 6px 2px 0px #000;
+
 }
 
 .image-latest {
@@ -735,10 +742,247 @@ svg {
 .left-btn:hover {
     /* transform: scale(1.2); */
     transform: translate(1px, 2px);
-box-shadow: 0px 0px;
+    box-shadow: 0px 0px;
     transition: all 0.5s;
 
 }
-.yellow{
+
+
+.tech24:hover {
+    transform: translate(-2px, -4px);
+    box-shadow: 3px 3px 1px gray;
+    transition: all 0.5s;
+    background-color: lightblue;
+
+}
+
+.yellow {
     background-color: #FFD230;
+    margin-top: 60px;
+    border-top: 5px solid #000;
+    padding-top: 70px;
+    position: relative;
+    padding-bottom: 90px;
+    padding-inline: 30px;
+}
+
+.rhombus {
+    width: 150px;
+    height: 150px;
+    transform: rotate(135deg);
+    background-color: #E6BD2B;
+    position: absolute;
+    top: 43px;
+    right: 50px;
+}
+
+.rhombus2 {
+    width: 120px;
+    height: 120px;
+    transform: rotate(155deg);
+    background-color: #FFC131;
+    position: absolute;
+    bottom: 43px;
+    left: 38px;
+}
+
+.authors {
+    text-align: center;
+}
+
+.authors h2 {
+    font-family: EXO, sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 48px;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.authors h3 {
+    font-family: EXO, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #525252;
+    margin-bottom: 10px;
+
+}
+
+.before-line {
+    width: 100px;
+    background-color: #000;
+    height: 8px;
+    margin-inline: auto;
+}
+
+.cardd {
+    display: flex;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.author-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 32%;
+    border: 3px solid #000;
+    padding: 20px;
+    background-color: #FEF9C2;
+    box-shadow: 6px 6px #000;
+    transition: all 0.4s;
+    position: relative;
+}
+
+.author-cards:hover {
+    transform: translate(-2px, -4px);
+    box-shadow: 5px 5px 1px white;
+    transition: 0.3s;
+}
+
+.author-badge {
+    border: 2px solid #000;
+    font-family: EXO, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    color: #fff;
+    width: 80px;
+    padding: 4px 6px;
+    position: absolute;
+    right: 20px;
+    top: 18px;
+    transform: rotate(13deg);
+}
+
+.bg-red {
+    background-color: red;
+}
+
+.bg-blue {
+    background-color: #2B7FFF;
+}
+
+.bg-violet {
+    background-color: #AD46FF;
+}
+
+.author-cards img {
+    width: 150px;
+    border: 4px solid #000;
+    margin-inline: auto;
+    margin-top: 10px;
+}
+
+.author-cards h3 {
+    font-family: EXO, sans-serif;
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 36px;
+    color: #000;
+}
+
+.author-cards h5 {
+    font-family: EXO, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #525252;
+}
+
+.author-cards p {
+    font-family: EXO, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #000;
+    max-width: 318px;
+}
+
+.author-icons {
+    margin-inline: auto;
+}
+
+.author-icons ul {
+    display: flex;
+    gap: 20px;
+}
+
+.author-icons ul li {
+    border: 1px solid #000;
+    background-color: #000;
+    padding: 13px;
+}
+
+.author-icons ul li:hover {
+    background-color: blue;
+}
+
+.author-icons ul li i {
+    color: white;
+
+}
+
+.gray {
+    background-color: #F5F5F5;
+    border-top: 5px solid #000;
+}
+
+.join {
+    /* margin-top: 40px; */
+    text-align: center;
+    padding-top: 100px;
+    padding-inline: 30px;
+
+}
+
+.join h2 {
+    font-family: EXO, sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 48px;
+    color: #000;
+    padding-bottom: 20px;
+}
+
+.join h3 {
+    font-family: EXO, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #525252;
+    padding-bottom: 15px;
+}
+
+.join-bottom {
+    display: flex;
+    gap: 20px;
+    padding-top: 50px;
+}
+.join-left{
+    display: flex;
+    flex-direction: column;
+}
+.join-left h3{
+   font-family: EXO, sans-serif;
+font-size: 36px;
+font-weight: 900;
+line-height: 40px;
+color: #000;
+}
+.join-th{
+    background-color: white;
+    padding: 15px;
+    border: 2px solid #000;
+    box-shadow: 5px 5px #000;
+    width: 585px;
+    text-align: left;
+}
+.join-th p{
+    font-family: EXO, sans-serif;
+font-size: 20px;
+font-weight: 600;
+line-height: 33px;
+color: #000;
 }
