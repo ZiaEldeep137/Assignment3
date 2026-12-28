@@ -960,18 +960,23 @@ svg {
     gap: 20px;
     padding-top: 50px;
 }
-.join-left{
+
+.join-left {
     display: flex;
     flex-direction: column;
 }
-.join-left h3{
-   font-family: EXO, sans-serif;
-font-size: 36px;
-font-weight: 900;
-line-height: 40px;
-color: #000;
+
+.join-left h3 {
+    font-family: EXO, sans-serif;
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 40px;
+    color: #000;
+    max-width: 585px;
+    text-align: left;
 }
-.join-th{
+
+.join-th {
     background-color: white;
     padding: 15px;
     border: 2px solid #000;
@@ -979,10 +984,102 @@ color: #000;
     width: 585px;
     text-align: left;
 }
-.join-th p{
+
+.join-th p {
     font-family: EXO, sans-serif;
-font-size: 20px;
-font-weight: 600;
-line-height: 33px;
-color: #000;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 33px;
+    color: #000;
+}
+
+.join-points {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    position: relative;
+    align-content: left;
+
+}
+
+.first,
+.second,
+.third,
+.forth {
+    display: flex;
+    align-content: center;
+    gap: 20px;
+    padding: 20px;
+    justify-content: flex-start;
+}
+
+.first-icon {
+    width: 50px;
+    border: 2px solid #000;
+    background-color: red;
+    height: 50px;
+    padding: 10px;
+    /* margin-top: 20px; */
+}
+
+.first-icon i,
+.second-icon i,
+.third-icon i,
+.forth-icon i {
+    color: white;
+    font-size: 22px;
+}
+
+.first-paragraph,
+.second-paragraph,
+.third-paragraph,
+.forth-paragraph {
+    font-family: EXO, sans-serif;
+    font-size: 17.5px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #000;
+    margin-top: 10px;
+}
+
+.second-paragraph p {
+    max-width: 518px;
+}
+
+.second-icon {
+    width: 50px;
+    border: 2px solid #000;
+    background-color: #2B7FFF;
+    height: 50px;
+    padding: 10px;
+    /* margin-top: 20px; */
+}
+
+.third-icon {
+    width: 50px;
+    border: 2px solid #000;
+    background-color: #AD46FF;
+    height: 50px;
+    padding: 10px;
+    /* margin-top: 20px; */
+}
+
+.forth-icon {
+    width: 50px;
+    border: 2px solid #000;
+    background-color: #00C950;
+    height: 50px;
+    padding: 10px;
+    /* margin-top: 20px; */
+}
+
+.join-btn {
+    padding: 20px;
+    font-family: EXO, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #fff;
+    width: 335px;
+    margin-left: 0;
 }
