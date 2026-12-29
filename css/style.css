@@ -837,13 +837,16 @@ svg {
 
 .join-bottom {
     display: flex;
-    gap: 20px;
+    gap: 64px;
     padding-top: 50px;
+    padding-bottom: 100px;
+    text-align: left;
 }
 
 .join-left {
     display: flex;
     flex-direction: column;
+    flex: 1;
 }
 
 .join-left h3 {
@@ -954,47 +957,68 @@ svg {
 }
 
 .join-btn {
-    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 32px;
     font-family: EXO, sans-serif;
     font-size: 24px;
     font-weight: 700;
     line-height: 32px;
     color: #fff;
-    width: 335px;
-    margin-left: 0;
+    width: fit-content;
+    margin-top: 40px;
+    margin-left: 20px;
+    border: 4px solid #000;
+    box-shadow: 6px 6px #000;
+    cursor: pointer;
 }
 
 .join-right {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 32px;
     text-align: left;
     flex: 1;
+    background-color: white;
+    border: 4px solid #000;
+    box-shadow: 6px 6px #000;
+    padding: 40px;
 }
 
 .join-right h4 {
     font-family: EXO, sans-serif;
-    font-size: 24px;
+    font-size: 32px;
     font-weight: 900;
-    line-height: 32px;
+    line-height: 36px;
     color: #000;
 }
 
 .rebel-cards {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 32px;
 }
 
 .rebel-card {
-    background-color: white;
-    border: 3px solid #000;
-    padding: 20px;
-    box-shadow: 6px 6px #000;
+    border: 2px solid #000;
+    padding: 16px 16px 16px 24px;
     display: flex;
     flex-direction: column;
     gap: 15px;
-    transition: all 0.4s;
+}
+
+.rebel-one {
+    background-color: #FEF2F2;
+}
+
+.rebel-two {
+    background-color: #EFF6FF;
+}
+
+.rebel-three {
+    background-color: #F5F3FF;
 }
 
 .rebel-card p {
@@ -1354,6 +1378,19 @@ svg {
     .join-left h3 {
         font-size: 28px;
         line-height: 34px;
+    }
+
+    .join-right {
+        padding: 24px;
+    }
+
+    .join-right h4 {
+        font-size: 28px;
+        line-height: 32px;
+    }
+
+    .join-btn {
+        margin-left: 0;
     }
 
     .left-square,
